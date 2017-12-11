@@ -18,4 +18,5 @@ end
 ```
   belongs_to :user
 ```
-
+备注：
+![](https://ws4.sinaimg.cn/large/006tKfTcgy1fmd2b6bxs2j30ri0kb0wk.jpg)
